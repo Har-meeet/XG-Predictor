@@ -1,0 +1,460 @@
+{
+  "figure_formats": [
+    "png",
+    "svg"
+  ],
+  "figure_sources": {
+    "model-comparisons": [
+      "selected-models.csv"
+    ],
+    "paired-changes": [
+      "paired-changes.csv"
+    ],
+    "calibration": [
+      "random-calibration.csv"
+    ],
+    "combined-calibration": [
+      "combined-calibration.csv",
+      "random-calibration.csv"
+    ],
+    "random-search": [
+      "random-summary.csv",
+      "combined-summary.csv"
+    ],
+    "learning-rate": [
+      "random-summary.csv",
+      "combined-summary.csv"
+    ],
+    "overfitting-checks": [
+      "sensitivity-fold-scores.csv"
+    ],
+    "xgboost-b-sensitivity": [
+      "xgboost-b-folds.csv",
+      "xgboost-b-sensitivity.csv"
+    ],
+    "heldout-results": [
+      "heldout-paired.csv",
+      "heldout-calibration.csv",
+      "heldout-scores.csv"
+    ],
+    "calibration-gaps": [
+      "calibration-gaps.csv",
+      "logistic-totals.csv"
+    ],
+    "importance": [
+      "importance.csv",
+      "importance-plan.json",
+      "importance-repeats.csv",
+      "importance-matches.csv",
+      "importance-contrasts.csv"
+    ],
+    "coverage-example": [
+      "coverage-example.json"
+    ]
+  },
+  "files": {
+    "calibration-gaps.csv": {
+      "sha256": "222b8907543eeb25921eeb8be985a284bc0f13cf211c1cb2ac03afcc96d32a49",
+      "rows": 264,
+      "columns": [
+        "model",
+        "start",
+        "end",
+        "shots",
+        "goals",
+        "xg",
+        "error",
+        "low",
+        "high",
+        "joint_low",
+        "joint_high"
+      ]
+    },
+    "combined-calibration.csv": {
+      "sha256": "e5dde3642e92d3517968c1eb8feb61294a55917b2e6407ff908da5754cfdf41a",
+      "rows": 40,
+      "columns": [
+        "experiment",
+        "model",
+        "bin",
+        "shots",
+        "goals",
+        "observed_rate",
+        "mean_prediction"
+      ]
+    },
+    "combined-fold-scores.csv": {
+      "sha256": "60b08c87374540381c36c31d292ec944baf2ce539e5b76350db9e01e78e9b93c",
+      "rows": 400,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "fold",
+        "train_shots",
+        "validation_shots",
+        "goals",
+        "train_scored",
+        "train_brier",
+        "train_log_loss",
+        "validation_log_loss",
+        "brier",
+        "mean_xg",
+        "gap"
+      ]
+    },
+    "combined-summary.csv": {
+      "sha256": "d232d76cb478113c8760486cfcb688c2461210df9cc7221d7755a08e78359124",
+      "rows": 80,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "train_brier",
+        "gap",
+        "mean_brier",
+        "fold_sd",
+        "folds",
+        "selected"
+      ]
+    },
+    "coverage-example.json": {
+      "sha256": "d7ebeb9dc7301bad28da8c86eb8b1af9e96283f69c5b0fb63ef8363295c03e6d"
+    },
+    "development-fold-scores.csv": {
+      "sha256": "1ad74788536b7f6a464e846e870e4bd856a6d18861ef0e03c6c150a5fa6126b5",
+      "rows": 225,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "fold",
+        "train_shots",
+        "validation_shots",
+        "goals",
+        "brier",
+        "mean_xg"
+      ]
+    },
+    "development-summary.csv": {
+      "sha256": "5b7ac9de60835f6a84faf5a071ce5fcae6014fa22ef92f58126378f599cffc0f",
+      "rows": 45,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "mean_brier",
+        "fold_sd",
+        "folds",
+        "selected"
+      ]
+    },
+    "heldout-calibration.csv": {
+      "sha256": "a49c103473ff8c3ef9ca0b6bfe66fa9f9f094c33a286230e31cadc9cb6b2df39",
+      "rows": 76,
+      "columns": [
+        "shot_type",
+        "model",
+        "start",
+        "end",
+        "shots",
+        "goals",
+        "matches",
+        "predicted",
+        "observed",
+        "low",
+        "high"
+      ]
+    },
+    "heldout-paired.csv": {
+      "sha256": "96a4787962fabdd1a4ccc20a7e6579dd5753b0315a9bf0bee5ba948a45543907",
+      "rows": 9,
+      "columns": [
+        "shot_type",
+        "model",
+        "primary",
+        "change",
+        "low",
+        "high"
+      ]
+    },
+    "heldout-plan.json": {
+      "sha256": "7881cd04ce4271a13e15ca7e220e6a7609a47a5014e9c745864444f1e2565f36"
+    },
+    "heldout-predictions.csv.gz": {
+      "sha256": "6c628de19ac2be68c90bbdf46d2278ff504f8aecbb5b0e625aceb13f749fea17",
+      "rows": 109480,
+      "columns": [
+        "match_id",
+        "shot_id",
+        "shot_type",
+        "is_goal",
+        "model",
+        "p"
+      ]
+    },
+    "heldout-scores.csv": {
+      "sha256": "d682934023f14a132444832072e5f1c1284523ef3a45c49ee04bac4b19f89c6e",
+      "rows": 11,
+      "columns": [
+        "shot_type",
+        "model",
+        "shots",
+        "goals",
+        "matches",
+        "xg",
+        "brier",
+        "low",
+        "high",
+        "log_loss"
+      ]
+    },
+    "importance-contrasts.csv": {
+      "sha256": "0bb1831c637da5674d15d2aaf3d3f2e71f843e16eec1d9e1b9786aebde800345",
+      "rows": 6,
+      "columns": [
+        "model",
+        "left",
+        "right",
+        "difference",
+        "low",
+        "high"
+      ]
+    },
+    "importance-matches.csv": {
+      "sha256": "39cd31b51a692be51c8c55a18ade9ac7c0a8c93c7b009e664ddf34a33eb9f374",
+      "rows": 17780,
+      "columns": [
+        "model",
+        "feature",
+        "match_id",
+        "shots",
+        "sum_change"
+      ]
+    },
+    "importance-plan.json": {
+      "sha256": "84a5655275207cf9bdfb6f6d61bfcff6b5e9e1eabb069c770c7ba86e5c7de180"
+    },
+    "importance-repeats.csv": {
+      "sha256": "db977fa8912f3f4b3a16b6c439eea2e73afffe761a2306a1245ab405a571e92c",
+      "rows": 560,
+      "columns": [
+        "model",
+        "feature",
+        "repeat",
+        "increase"
+      ]
+    },
+    "importance.csv": {
+      "sha256": "8c36f3a02dbd2f96501839eb582c707ca332b9e172c66345fda93727478a4653",
+      "rows": 28,
+      "columns": [
+        "model",
+        "feature",
+        "kind",
+        "baseline",
+        "permuted",
+        "increase",
+        "low",
+        "high",
+        "shuffle_sd"
+      ]
+    },
+    "logistic-totals.csv": {
+      "sha256": "a322c4396104dcb5b843cba913f451c5cd9c15e28d7a06dbea2a05a009a337b1",
+      "rows": 7,
+      "columns": [
+        "sample",
+        "shots",
+        "goals",
+        "xg",
+        "error"
+      ]
+    },
+    "match-split.csv": {
+      "sha256": "c04da6da8279dbd326d4990de4f45ecd7338b51230a6bdd10fe07b9109d19985",
+      "rows": 4235,
+      "columns": [
+        "match_id",
+        "competition_id",
+        "season_id",
+        "partition",
+        "validation_fold"
+      ]
+    },
+    "matched-settings.csv": {
+      "sha256": "ad47be96de2e76efa2ec9f6947e3fd1f7a67074e3bf1991b5c1496435d4d9fb0",
+      "rows": 80,
+      "columns": [
+        "model",
+        "settings",
+        "A",
+        "B",
+        "C",
+        "D",
+        "D_minus_B",
+        "D_minus_C"
+      ]
+    },
+    "paired-changes.csv": {
+      "sha256": "4b279375bf9759f5f86031cc38f14c4307db048312adce2c42576ff3845de643",
+      "rows": 18,
+      "columns": [
+        "model",
+        "after",
+        "before",
+        "change",
+        "low",
+        "high"
+      ]
+    },
+    "random-calibration.csv": {
+      "sha256": "4e9e2ade9b6a9ec25f6f2640e0f8f018b196385b505bddc6234d7e2b8c9ca06a",
+      "rows": 126,
+      "columns": [
+        "experiment",
+        "model",
+        "bin",
+        "shots",
+        "goals",
+        "observed_rate",
+        "mean_prediction"
+      ]
+    },
+    "random-fold-scores.csv": {
+      "sha256": "a0192a36babdeed98db5f56caa42c004e7fa00397334b07416396d4eae949042",
+      "rows": 1500,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "fold",
+        "train_shots",
+        "validation_shots",
+        "goals",
+        "train_scored",
+        "train_brier",
+        "train_log_loss",
+        "validation_log_loss",
+        "brier",
+        "mean_xg",
+        "gap"
+      ]
+    },
+    "random-summary.csv": {
+      "sha256": "171b039d322fc5b8547032dac6345d1954f076f56f08eb60368b313b4c389b03",
+      "rows": 300,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "train_brier",
+        "gap",
+        "mean_brier",
+        "fold_sd",
+        "folds",
+        "selected"
+      ]
+    },
+    "selected-models.csv": {
+      "sha256": "01a55528ed41334687b76dc1c733da74ac63ac1eb31f90857c4c702017199962",
+      "rows": 19,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "train_brier",
+        "gap",
+        "mean_brier",
+        "fold_sd",
+        "folds",
+        "selected",
+        "low",
+        "high",
+        "train_log_loss",
+        "validation_log_loss"
+      ]
+    },
+    "sensitivity-fold-scores.csv": {
+      "sha256": "aaf170ab6a063e66f2bf95319f8e444e9b3d68e7a0339f01589059060b2b7928",
+      "rows": 510,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "fold",
+        "train_shots",
+        "validation_shots",
+        "goals",
+        "train_scored",
+        "train_brier",
+        "brier",
+        "mean_xg",
+        "gap"
+      ]
+    },
+    "sensitivity-summary.csv": {
+      "sha256": "570fe2207eed937e0e1516fcc7361df09ba21b93346909eb4c6d0348e27d8ade",
+      "rows": 102,
+      "columns": [
+        "experiment",
+        "model",
+        "settings",
+        "train_brier",
+        "gap",
+        "mean_brier",
+        "fold_sd",
+        "folds",
+        "selected"
+      ]
+    },
+    "shot-context-audit.json": {
+      "sha256": "f95015759c113dda31e39c18299491d45bc9c34c2764a30518d6131330104ef5"
+    },
+    "shot-feature-validation.json": {
+      "sha256": "752e827c03423f8ba4f6f83e755a09ab5d18e76172cae9a17344b6212e381b9b"
+    },
+    "shot-preparation.json": {
+      "sha256": "650eb469a4f8cc1ac71f381fcea6bf8fcc1493b5d4fd1bd6e1cc6424721d5e57"
+    },
+    "visible-shot-context-audit.json": {
+      "sha256": "dc80781fb28f4db3884fa99f8f2d7ca6ba3e1da096829c64163b6ffe32b84d8f"
+    },
+    "xgboost-b-folds.csv": {
+      "sha256": "131888a1a382fe29f4ca15a8e6f5a1c6104e88273fe6b0ecde4b3af477de1589",
+      "rows": 105,
+      "columns": [
+        "max_depth",
+        "learning_rate",
+        "n_estimators",
+        "fold",
+        "varied",
+        "train_brier",
+        "validation_brier",
+        "train_log_loss",
+        "validation_log_loss",
+        "change_vs_reference",
+        "gap"
+      ]
+    },
+    "xgboost-b-sensitivity.csv": {
+      "sha256": "41730b354e5b638bd31b00e12d488c45ddffb585964e3a867ca77a4985ffe2ca",
+      "rows": 21,
+      "columns": [
+        "varied",
+        "max_depth",
+        "learning_rate",
+        "n_estimators",
+        "train_brier",
+        "validation_brier",
+        "train_sd",
+        "validation_sd",
+        "gap",
+        "change_vs_reference",
+        "folds_better",
+        "train_log_loss",
+        "validation_log_loss"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "goals": 11842,
+  "matches": 4235,
+  "missing_values_observed": {
+    "freeze_frame": 1065,
+    "goal_angle": 24,
+    "goalkeeper": 1170
+  },
+  "raw_events_spot_checked": 27,
+  "shots": 107918,
+  "status": "passed",
+  "test_matches": 635
+}

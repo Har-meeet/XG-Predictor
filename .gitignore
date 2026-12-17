@@ -1,1 +1,18 @@
+/data/
+/reproduction/
+/context/
+/XG-report-handoff.zip
+/XG-report-handoff.tmp
 
+/results/development-predictions.csv.gz
+/results/sensitivity-predictions.csv.gz
+/results/random-predictions.csv.gz
+/results/combined-predictions.csv.gz
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mplconfig/
+.DS_Store

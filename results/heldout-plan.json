@@ -1,0 +1,156 @@
+{
+  "XGBoost B": {
+    "experiment": "B",
+    "model": "xgboost",
+    "settings": {
+      "learning_rate": 0.15726689820313938,
+      "max_depth": 2,
+      "n_estimators": 400
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "body_part",
+      "technique",
+      "nearest_defender_distance",
+      "goalkeeper_depth",
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole"
+    ],
+    "shot_type": "Open Play",
+    "seed": 522
+  },
+  "Forest B": {
+    "experiment": "B",
+    "model": "forest",
+    "settings": {
+      "max_depth": 14,
+      "min_samples_leaf": 8,
+      "n_estimators": 144
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "body_part",
+      "technique",
+      "nearest_defender_distance",
+      "goalkeeper_depth",
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole"
+    ],
+    "shot_type": "Open Play",
+    "seed": 522
+  },
+  "Tree B": {
+    "experiment": "B",
+    "model": "tree",
+    "settings": {
+      "criterion": "gini",
+      "max_depth": 7,
+      "min_samples_leaf": 64
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "body_part",
+      "technique",
+      "nearest_defender_distance",
+      "goalkeeper_depth",
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole"
+    ],
+    "shot_type": "Open Play",
+    "seed": 522
+  },
+  "Logistic D": {
+    "experiment": "D",
+    "model": "logistic",
+    "settings": {
+      "C": 0.2680662918144023,
+      "l1_ratio": 1,
+      "solver": "liblinear"
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "body_part",
+      "technique",
+      "nearest_defender_distance",
+      "goalkeeper_depth",
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole",
+      "coverage_defenders_near",
+      "coverage_defenders_middle",
+      "coverage_defenders_far",
+      "coverage_teammates_near",
+      "coverage_teammates_middle",
+      "coverage_teammates_far",
+      "coverage_goalkeeper_near",
+      "coverage_goalkeeper_middle",
+      "coverage_goalkeeper_far",
+      "coverage_all_near",
+      "coverage_all_middle",
+      "coverage_all_far"
+    ],
+    "shot_type": "Open Play",
+    "seed": 522
+  },
+  "XGBoost A": {
+    "experiment": "A",
+    "model": "xgboost",
+    "settings": {
+      "learning_rate": 0.15726689820313938,
+      "max_depth": 2,
+      "n_estimators": 246
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "body_part",
+      "technique"
+    ],
+    "shot_type": "Open Play",
+    "seed": 522
+  },
+  "Geometry": {
+    "experiment": "free_geometry",
+    "model": "logistic",
+    "settings": {
+      "C": 6.157588050123306,
+      "l1_ratio": 0,
+      "solver": "liblinear"
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle"
+    ],
+    "shot_type": "Free Kick",
+    "seed": 522
+  },
+  "Pooled": {
+    "experiment": "pooled_free_position",
+    "model": "logistic",
+    "settings": {
+      "C": 0.0037663072739648785,
+      "l1_ratio": 1,
+      "solver": "liblinear"
+    },
+    "columns": [
+      "goal_distance",
+      "goal_angle",
+      "coverage_defenders_whole",
+      "goalkeeper_depth",
+      "shot_type"
+    ],
+    "shot_type": "Free Kick",
+    "seed": 522
+  }
+}

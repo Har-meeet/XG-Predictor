@@ -1,0 +1,4 @@
+results/*.csv -text
+results/*.json -text
+*.gz binary
+*.png binary

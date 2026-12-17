@@ -1,0 +1,69 @@
+{
+  "models": {
+    "XGBoost B": "XGBoost-B",
+    "Forest B": "Forest-B"
+  },
+  "seed": 522,
+  "repeats": 20,
+  "bootstrap_draws": 5000,
+  "cohort": "held-out open play",
+  "shots": 15236,
+  "matches": 635,
+  "metric": "permuted Brier minus original Brier",
+  "groups": {
+    "Shot geometry": [
+      "goal_distance",
+      "goal_angle"
+    ],
+    "Body part + technique": [
+      "body_part",
+      "technique"
+    ],
+    "All positioning": [
+      "nearest_defender_distance",
+      "goalkeeper_depth",
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole"
+    ],
+    "All coverage": [
+      "coverage_defenders_whole",
+      "coverage_teammates_whole",
+      "coverage_goalkeeper_whole",
+      "coverage_all_whole"
+    ],
+    "Shot distance": [
+      "goal_distance"
+    ],
+    "Shot angle": [
+      "goal_angle"
+    ],
+    "Body part": [
+      "body_part"
+    ],
+    "Technique": [
+      "technique"
+    ],
+    "Nearest defender": [
+      "nearest_defender_distance"
+    ],
+    "Keeper depth": [
+      "goalkeeper_depth"
+    ],
+    "Defender coverage": [
+      "coverage_defenders_whole"
+    ],
+    "Teammate coverage": [
+      "coverage_teammates_whole"
+    ],
+    "Keeper coverage": [
+      "coverage_goalkeeper_whole"
+    ],
+    "Combined coverage": [
+      "coverage_all_whole"
+    ]
+  },
+  "shuffle": "Shared shot permutations across models and groups, jointly within each group",
+  "interval": "Pointwise 95% match percentile bootstrap after averaging permutations"
+}

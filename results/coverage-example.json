@@ -1,0 +1,72 @@
+{
+  "synthetic": true,
+  "shot": [
+    106,
+    37
+  ],
+  "players": [
+    {
+      "location": [
+        109,
+        37.4
+      ],
+      "teammate": false,
+      "position": {
+        "name": "Defender"
+      }
+    },
+    {
+      "location": [
+        114,
+        38.55
+      ],
+      "teammate": false,
+      "position": {
+        "name": "Defender"
+      }
+    },
+    {
+      "location": [
+        115,
+        41.0
+      ],
+      "teammate": true,
+      "position": {
+        "name": "Teammate"
+      }
+    },
+    {
+      "location": [
+        118,
+        40.9
+      ],
+      "teammate": false,
+      "position": {
+        "name": "Goalkeeper"
+      }
+    }
+  ],
+  "radius": 0.22459016393442618,
+  "features": {
+    "has_freeze_frame": 1,
+    "has_goalkeeper_location": 1,
+    "goalkeeper_depth": 2,
+    "nearest_defender_distance": 3.026549190084311,
+    "coverage_defenders_whole": 0.30033722353218534,
+    "coverage_defenders_near": 0.31725077524220097,
+    "coverage_defenders_middle": 0.5529110069549471,
+    "coverage_defenders_far": 0.0,
+    "coverage_teammates_whole": 0.08526193729364613,
+    "coverage_teammates_near": 0.0,
+    "coverage_teammates_middle": 0.0,
+    "coverage_teammates_far": 0.2790084397877751,
+    "coverage_goalkeeper_whole": 0.06654894583914399,
+    "coverage_goalkeeper_near": 0.0,
+    "coverage_goalkeeper_middle": 0.02058341546295381,
+    "coverage_goalkeeper_far": 0.1948970550535323,
+    "coverage_all_whole": 0.45214810666497546,
+    "coverage_all_near": 0.31725077524220097,
+    "coverage_all_middle": 0.5734944224179008,
+    "coverage_all_far": 0.4739054948413074
+  }
+}
